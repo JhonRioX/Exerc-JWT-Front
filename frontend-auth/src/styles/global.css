@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    padding-top: 70px; /* ESPAÇO PARA NAVBAR */
+    background: linear-gradient(135deg, #0F172A, #1E293B);
+    color: #FFF;
+    min-height: 100vh;
+}
+
+input, textarea {
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #22C55E;
+    color: #FFF;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #16A34A;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 500px) {
+    .home-box, .adm-box, .contato-box {
+        width: 90%;
+    }
+}
